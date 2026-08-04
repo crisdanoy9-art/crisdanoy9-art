@@ -8,7 +8,7 @@ I'm an aspiring software developer passionate about web development and technolo
 
 * 🌱 Currently learning modern web development
 * 💡 Passionate about creating practical and user-friendly applications
-* 🛠️ Interested in frontend, backend, and database development
+* 🛠️ Interested in UI/UX designer, frontend, backend, and database development
 * 📚 Continuously improving my programming skills through personal projects
 
 Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
